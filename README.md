@@ -40,21 +40,24 @@ The unpacked Electron build is written to `dist/linux-unpacked/`. This is a Linu
 
 ### Included
 
-- Verdant Hollow village environment
-- Third-person movement and follow camera
+- Verdant Hollow village environment and third-person follow camera
 - Three usable combat spells plus STONEFLOAT: Fire, Frost, Wind, STONEFLOAT
-- Enemy combat and respawn behavior
-- 28-entry spell registry
-- Spellbook, HUD, quest counter, and save/load
+- Distinct Gloom Wolf, Brute, Ranged, and Skitterwing enemy behaviors
+- Three-rune awakening puzzle and three Hollow crystal collectibles
+- Sanctuary checkpoint, combat defeat recovery, and spell/quest progression
+- Versioned local save/load with rune and quest state
+- Web Audio spell and combat cues
+- Touch movement and casting controls for coarse-pointer/mobile layouts
+- 28-entry spell registry with implemented and locked states
 
 ### Honest limitations
 
 - This is a vertical slice, not the complete Wildermere game.
 - The remaining 24 spell entries are clearly marked as locked in the spellbook.
 - The requested six-region expansion is not implemented beyond Verdant Hollow.
-- Native Android APK/AAB packaging was not attempted because the Android SDK and Godot workflow are unavailable.
-- The slice currently has no music, sound effects, full progression system, or environmental puzzle system.
-- Houses PDF source was unavailable, so house models are not based on that attachment.
+- Native Android APK/AAB packaging was not attempted because the Android SDK and native toolchain are unavailable.
+- There is no authored music track; only short procedural Web Audio effects are included.
+- Houses PDF source was unavailable or empty, so house models are not based on that attachment.
 
 # PlayGround
 
