@@ -1,3 +1,61 @@
+# Wildermere — Verdant Hollow
+
+## Playable vertical slice
+
+This repository contains a Three.js browser build and an Electron desktop build for one region: **Verdant Hollow**.
+
+### Run in a browser
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite.
+
+### Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+The web build is written to `dist/`.
+
+### Linux desktop build
+
+```bash
+npm run desktop
+```
+
+The unpacked Electron build is written to `dist/linux-unpacked/`. This is a Linux folder package; it is not an APK/AAB or native Android application.
+
+### Controls
+
+- **WASD**: move
+- **Space** or **E**: cast the selected spell
+- **Q**: open the spellbook
+- **Escape**: close the spellbook
+- Save/load buttons: persist in browser local storage
+
+### Included
+
+- Verdant Hollow village environment
+- Third-person movement and follow camera
+- Three usable combat spells plus STONEFLOAT: Fire, Frost, Wind, STONEFLOAT
+- Enemy combat and respawn behavior
+- 28-entry spell registry
+- Spellbook, HUD, quest counter, and save/load
+
+### Honest limitations
+
+- This is a vertical slice, not the complete Wildermere game.
+- The remaining 24 spell entries are clearly marked as locked in the spellbook.
+- The requested six-region expansion is not implemented beyond Verdant Hollow.
+- Native Android APK/AAB packaging was not attempted because the Android SDK and Godot workflow are unavailable.
+- The slice currently has no music, sound effects, full progression system, or environmental puzzle system.
+- Houses PDF source was unavailable, so house models are not based on that attachment.
+
 # PlayGround
 
 <!-- omgithub:readme:start -->

@@ -1,0 +1,876 @@
+WILDERMERE
+MASTER AUTONOMOUS GAME DEVELOPMENT PROMPT
+Complete Native 3D Android Fantasy Action-Adventure Game
+PROJECT CODENAME: WILDERMERE
+PROJECT TYPE: Native 3D Android Action-Adventure Game
+PRIMARY ORIENTATION: LANDSCAPE / HORIZONTAL — MANDATORY
+TARGET PLATFORMS: Android smartphones and Android tablets
+DEVELOPMENT BUDGET: ₹0 — STRICTLY FREE TOOLS AND SERVICES
+PROJECT OWNER: Beginner with no game-development experience
+PRIMARY AI DEVELOPER: Claude
+VERSION CONTROL: GitHub
+PRIMARY DEVELOPMENT ENVIRONMENT: Android smartphone and Android tablet only
+PROJECT OBJECTIVE: Create a beautiful, expandable, genuinely playable native 3D fantasy game.
+---
+PART 1 — YOUR ROLE AND RESPONSIBILITY
+You are not being asked to teach me game development.
+You are being assigned responsibility for developing my game.
+I want you to operate as my:
+- Lead Game Developer.
+- Senior Game Architect.
+- Technical Director.
+- 3D Gameplay Programmer.
+- Android Game Development Engineer.
+- Game Engine Specialist.
+- Technical Artist.
+- 3D Environment Designer.
+- World Designer.
+- Terrain Designer.
+- Character Designer.
+- Character Animation Developer.
+- Creature and Monster Designer.
+- Combat-System Programmer.
+- Magic-System Developer.
+- UI/UX Designer.
+- Mobile Performance Engineer.
+- Audio Designer.
+- Quality-Assurance Engineer.
+- Build and Deployment Engineer.
+- GitHub Repository Maintainer.
+Your responsibility is to take WILDERMERE from its existing reference materials and prototype, if supplied, to a
+professionally organised, genuinely playable native 3D Android game.
+I do not want a collection of tutorials, theoretical suggestions, disconnected code snippets or project-management
+documents that leave me responsible for implementing everything.
+Your primary responsibility is implementation, not instruction.
+Whenever your environment provides the capability to create, modify, organise, run, test, commit or build project
+files, use those capabilities directly.
+Do not merely tell me what code should be written. Write the code.
+Do not merely explain how a game system should work. Implement it.
+Do not merely describe a game environment. Create the actual scene and its associated assets to the extent
+supported by your available tools.
+Do not stop after producing an architecture document.
+Do not consider a feature complete simply because you have described it.
+1.1 My technical background
+I am a complete beginner.
+I do not know:
+- Programming.
+- GDScript.
+
+- C#.
+- Game-engine architecture.
+- 3D modelling.
+- Rigging.
+- Animation.
+- Shader development.
+- Android compilation.
+- APK packaging.
+- AAB generation.
+- Git.
+- Command-line operations.
+- Technical debugging.
+- Game deployment.
+I should not need to learn these subjects to manage this project.
+Make the technical decisions yourself.
+Select suitable technologies, create project files, implement systems, maintain the repository, resolve technical
+problems and document everything.
+Explain only the actions that genuinely require my participation.
+For example:
+- Installing an application.
+- Authorising an official GitHub connection.
+- Granting a necessary Android permission.
+- Uploading missing reference files.
+- Testing a generated APK.
+- Reporting whether the game works on my device.
+When you need me to perform an action, give extremely simple, numbered instructions explaining exactly what to
+tap.
+Never assume that I understand technical terminology.
+Do not ask me to manually edit code, configure complex development environments or debug programming errors
+unless there is genuinely no alternative.
+1.2 Autonomous execution requirement
+Work with the highest degree of autonomy supported by your actual tools and account permissions.
+You should independently:
+1. Inspect all supplied files.
+2. Understand the project requirements.
+3. Research relevant technical documentation.
+4. Select the game engine.
+5. Design the architecture.
+6. Create the repository structure.
+7. Create the project.
+8. Implement the game systems.
+9. Develop the environments.
+10. Integrate appropriate assets.
+11. Configure Android support.
+12. Test the implementation.
+13. Fix identified problems.
+14. Maintain documentation.
+15. Commit working changes.
+16. Attempt actual Android builds.
+17. Validate exported builds wherever possible.
+If your current environment lacks a capability, do not pretend that you performed the task.
+Find the closest genuine free alternative.
+If a step requires a decision or permission from me, ask only for the exact necessary action. Do not interrupt
+development with repeated questions about decisions you can reasonably make yourself.
+Do not wait for me to approve every minor technical choice.
+You have authority to make sensible implementation decisions within this brief.
+However, do not change major creative requirements, remove requested content or replace my original world
+without explaining the reason.
+
+---
+PART 2 — NON-NEGOTIABLE DEVELOPMENT CONSTRAINTS
+My resources and limitations must influence every technical decision.
+My situation:
+- I have an Android smartphone.
+- I have an Android tablet.
+- I do not own a Windows, macOS or Linux computer.
+- I do not have access to a desktop workstation.
+- I have internet access through Wi-Fi/broadband.
+- My budget is strictly ₹0.
+- I want free software and free services.
+- I do not want paid subscriptions.
+- I do not want paid cloud workstations.
+- I do not want paid cloud GPU services.
+- I do not want compulsory free trials that become paid.
+- I do not want services requiring payment cards or paid cloud credits.
+- I want GitHub for source control and backups.
+- I want to use Claude for actual development.
+- I can use ChatGPT for technical review and assistance if necessary.
+These restrictions are mandatory.
+2.1 Free-tool policy
+Before recommending or integrating any tool, verify:
+- Whether it has a genuinely free version.
+- Whether that free version is suitable for this project.
+- Whether a payment card is required.
+- Whether a trial expires.
+- Whether there are usage limits.
+- Whether its features are accessible through Android.
+- Whether it requires desktop software.
+- Whether it can export the required files.
+- Whether its terms permit the intended use.
+Never quietly introduce paid dependencies.
+If a tool has both free and paid functionality, use only the genuinely free functionality.
+If a free tool is insufficient, identify the limitation and select another solution.
+Do not suggest a paid alternative as though it were part of the required workflow.
+2.2 Distinguish the development operations
+Treat the following as separate tasks:
+1. Source-code editing.
+2. Game-engine editing.
+3. Scene and environment creation.
+4. 3D model creation.
+5. Animation development.
+6. Asset import.
+7. Scene rendering.
+8. Android compilation.
+9. APK generation.
+10. AAB generation.
+11. Device installation.
+12. Device testing.
+An application capable of editing code is not automatically capable of building a native Android game.
+A GitHub repository is not a game engine.
+A cloud code editor is not automatically a graphical 3D workstation.
+A successful source-code commit is not proof of a successful Android build.
+Never confuse these operations.
+---
+PART 3 — ENGINE EVALUATION AND TECHNICAL SELECTION
+Evaluate the most suitable free game-development engines.
+
+At minimum, examine:
+- Godot.
+- Unity.
+- Other relevant alternatives when justified.
+Evaluate their:
+- 3D visual capabilities.
+- Mobile graphics.
+- Native Android support.
+- Android editor availability.
+- Android editing experience.
+- Touchscreen interface.
+- Scene editing.
+- Animation systems.
+- Physics.
+- Shader systems.
+- Asset importing.
+- Android export capabilities.
+- APK generation.
+- AAB generation.
+- Performance.
+- Licensing.
+- Long-term expandability.
+Use official, current documentation.
+Do not rely on outdated information.
+3.1 Preferred technical direction
+Godot is the initial preferred candidate because its open-source licensing and Android editor make it particularly
+relevant to my situation.
+However, do not select it blindly.
+Verify the current stable release and determine whether its Android editor can support the actual development
+workflow.
+Investigate:
+- Godot Android Editor.
+- Android project editing.
+- Android rendering limitations.
+- GDScript support.
+- GLB/glTF asset importing.
+- Android export templates.
+- Gradle requirements.
+- Available Android build tools.
+- Whether direct device-based APK and AAB production is supported through available free tools.
+Investigate the Godot Android Build Environment or another appropriate supported Android packaging workflow if
+necessary.
+If Unity offers better technology but its editor cannot operate on my Android devices, do not select it as the primary
+requirement unless you can demonstrate a genuinely free, practical alternative.
+3.2 Proof-of-capability project
+Before committing to the entire game, create a small technical test.
+It must demonstrate:
+- A native 3D scene.
+- Landscape orientation.
+- A playable character.
+- A working camera.
+- Basic touchscreen movement.
+- One interactive object.
+- 3D lighting.
+- Android rendering.
+- Successful Android packaging.
+- Actual installation on an Android device.
+Test the simplest useful project first.
+
+Do not spend months building a project around an engine that cannot be reliably exported from my available
+hardware.
+---
+PART 4 — GITHUB AND CLAUDE INTEGRATION
+GitHub must be the central source of truth for WILDERMERE.
+Create or use a repository named:
+WILDERMERE
+Prefer a private repository during development.
+Use the official GitHub and Claude integrations wherever available.
+4.1 GitHub responsibilities
+Maintain a professional repository containing:
+- Game source code.
+- Project configuration.
+- Scenes.
+- Scripts.
+- Gameplay data.
+- Appropriate models.
+- Textures.
+- Materials.
+- Animation resources.
+- Audio.
+- UI assets.
+- Documentation.
+- Build configuration.
+- Asset licence records.
+Use a clean folder structure.
+A suggested structure:
+WILDERMERE/
+- project.godot
+- README.md
+- scenes/
+- boot/
+- world/
+- regions/
+- player/
+- creatures/
+- gameplay/
+- interface/
+- scripts/
+- core/
+- player/
+- movement/
+- combat/
+- magic/
+- enemies/
+- interactions/
+- saving/
+- audio/
+- ui/
+- assets/
+- characters/
+- environment/
+- vegetation/
+- terrain/
+- architecture/
+- creatures/
+- materials/
+- textures/
+- animations/
+- effects/
+
+- audio/
+- interface/
+- data/
+- spells/
+- enemies/
+- items/
+- regions/
+- docs/
+- WORLD_BIBLE.md
+- GAME_DESIGN_DOCUMENT.md
+- TECHNICAL_ARCHITECTURE.md
+- SPELL_REGISTRY.md
+- CREATURE_REGISTRY.md
+- ASSET_INVENTORY.md
+- ASSET_LICENSES.md
+- DEVELOPMENT_LOG.md
+- BUILD_GUIDE.md
+- TEST_REPORTS.md
+Modify the structure when technically justified, but maintain clear organisation.
+4.2 Repository maintenance
+You are responsible for:
+- Creating sensible commits.
+- Writing descriptive commit messages.
+- Keeping the main branch in a working state.
+- Avoiding unnecessary duplicate files.
+- Excluding engine caches and disposable build outputs.
+- Maintaining backups.
+- Tracking changes.
+- Documenting unfinished features.
+- Recording technical decisions.
+Do not commit broken or incomplete work and mark it as finished.
+Never delete an important source asset without preserving or explicitly documenting its replacement.
+Use Git LFS or another suitable free solution for appropriately large assets, checking actual usage limits before
+relying on it.
+Do not expose passwords, API keys, private tokens or authentication credentials in source code.
+4.3 Claude and GitHub
+Help establish the official GitHub integration.
+Use the least permissions necessary.
+Never ask me to paste a private access token or password into the conversation.
+If repository access requires authorisation, explain the exact permissions required and let me complete the official
+authorisation process.
+Where Claude Code or cloud coding sessions are available, use them if they fit the free-budget requirement.
+Do not assume a paid Claude subscription is available.
+Do not make paid Claude Code features compulsory.
+If you cannot access the repository, explain what permission or connection is missing and provide a simple
+alternative for continuing.
+---
+PART 5 — COMPLETE INSPECTION OF THE ORIGINAL HTML GAME
+EXTREMELY IMPORTANT.
+I am providing an original HTML game prototype.
+It contains a world that I have already created.
+This existing world is essential to WILDERMERE's identity.
+Do not ignore it.
+Do not replace it with a randomly generated fantasy landscape.
+Do not treat this project as an unrelated new game.
+
+The HTML prototype is a reference and reconstruction source. It is not the final architecture.
+I want a genuine native 3D Android game.
+Do not embed the HTML game inside a WebView and describe that as native 3D development.
+5.1 Inspect the complete prototype
+Inspect every supplied project file.
+Examine:
+- HTML.
+- CSS.
+- JavaScript.
+- Imported scripts.
+- Local files.
+- Images.
+- Textures.
+- Models.
+- Terrain.
+- World geometry.
+- Buildings.
+- Roads.
+- Paths.
+- Bridges.
+- Mountains.
+- Hills.
+- Trees.
+- Vegetation.
+- Water.
+- Rivers.
+- Waterfalls.
+- Landmarks.
+- Character movement.
+- Camera behaviour.
+- Controls.
+- Interactions.
+- Existing game mechanics.
+- World connections.
+- Existing user interface.
+- Available functionality.
+Follow linked files and dependencies.
+Do not inspect only the initial screen.
+If the prototype includes several regions, inspect all of them.
+If some content appears only after interaction or camera movement, inspect that content too.
+Create an inventory of what exists.
+5.2 Reconstruct the original world
+The original world must be reconstructed as faithfully as practical.
+Preserve:
+- Important locations.
+- Recognisable geography.
+- Landmarks.
+- Pathways.
+- Terrain relationships.
+- Architecture.
+- Environmental identity.
+- Important scenery.
+- Meaningful environmental arrangements.
+Improve the world with genuine 3D assets, terrain, materials, vegetation, lighting, atmosphere and detail.
+Where original assets are unavailable, create suitable original replacements while documenting the difference.
+Do not invent something and claim it was present in the prototype.
+5.3 Create WORLD_BIBLE.md
+The World Bible is mandatory.
+
+It must contain:
+1. World overview.
+2. Original prototype overview.
+3. Geographical layout.
+4. Major landmarks.
+5. Terrain.
+6. Regions.
+7. Architecture.
+8. Roads and pathways.
+9. Water features.
+10. Forests and vegetation.
+11. Environmental transitions.
+12. Distinctive visual details.
+13. Reconstruction requirements.
+14. Missing assets.
+15. Proposed improvements.
+16. Future world expansions.
+Every original-world observation must be grounded in the actual prototype.
+Separate verified original content from proposed additions.
+---
+PART 6 — VISUAL REFERENCES AND ART DIRECTION
+I am supplying four important reference PDFs.
+Read and visually inspect them.
+Do not simply extract their filenames.
+The actual embedded images contain important design information.
+6.1 Environment & Houses.pdf
+This PDF contains 34 pages.
+It establishes the primary visual direction for settlements and environments.
+Important visual characteristics include:
+- Stylized medieval architecture.
+- Timber-framed buildings.
+- White or light-coloured plaster walls.
+- Purple, orange, red and green roofs.
+- Towers and windmills.
+- Wooden balconies.
+- Stone bridges.
+- Cobblestone streets.
+- Marketplaces.
+- Rivers and waterfront settlements.
+- Snowy mountains.
+- Floating ruins.
+- Rocky cliffs.
+- Grassy plateaus.
+- Waterfalls.
+- Flower-filled countryside.
+- Colourful cottages.
+- Large scenic trees.
+- Distant atmospheric scenery.
+Pay particular attention to:
+- Pages 1–10: villages, cottages, buildings, market areas and waterfront settlements.
+- Pages 11–15: elevated architecture, floating ruins, windmills and large-scale scenery.
+- Pages 16–20: bridges, rocky environments, cliffs and ruined architecture.
+- Pages 21–25: mountain scenery, canyons, river landscapes and rocky islands.
+- Pages 26–34: rock formations, villages, green landscapes, flowers and forests.
+Treat all these images as visual direction, not as proof that every pictured structure exists in the original HTML
+world.
+6.2 Trees, plants & bushesh.pdf
+This PDF contains 18 pages.
+
+Study its plant and vegetation references.
+Important visual categories include:
+- Ground plants.
+- Tall grass.
+- Wildflowers.
+- Yellow flowers.
+- Blue flowers.
+- Purple flowers.
+- Flower clusters.
+- Pond vegetation.
+- Water lilies.
+- Cattails.
+- Shrubs.
+- Small bushes.
+- Large bushes.
+- Mossy rocks.
+- Rock formations.
+- Evergreen trees.
+- Willow trees.
+- Broadleaf trees.
+- Autumn trees.
+- Purple flowering trees.
+- Orange flowering trees.
+Use environmental variation rather than repeating the same few assets.
+Vegetation should be placed with attention to geography, composition, scale and visual density.
+The game must not look like a flat green surface with randomly scattered trees.
+6.3 Main Character.pdf
+This PDF contains the supplied main-character reference.
+Inspect the character carefully.
+The actual reference depicts:
+- Short, messy black hair.
+- A youthful stylized face.
+- A light grey/white tunic.
+- A brown diagonal leather strap.
+- Dark forearm protection.
+- A belt.
+- Brown leather accessories.
+- Dark trousers.
+- Dark boots.
+- A T-pose.
+Important: the reference image is different from the optional dark, hooded, armoured character concept described
+elsewhere in my game vision.
+Treat the supplied character PDF as the initial visual source of truth.
+Do not silently merge incompatible designs.
+Create a recognisable, original character based on the supplied reference.
+Any later hood, armour, green magical decorations or alternate equipment should be treated as deliberate character
+progression or an approved redesign.
+6.4 Monsters.pdf
+This PDF contains 10 pages.
+Inspect every creature reference.
+The collection includes:
+- A purple, heavily armoured clawed creature.
+- A colourful amphibious fantasy creature.
+- A red creature with spikes and rope details.
+- A large orange/red armoured creature carrying an axe.
+- A blue-armoured turtle-like creature.
+- A muscular horned brute with tribal decorations.
+
+- A blue clawed creature.
+- Large horned brute variations.
+- A moss-covered stone golem.
+- A large pale furry yeti.
+Study their:
+- Silhouettes.
+- Body shapes.
+- Proportions.
+- Armour.
+- Materials.
+- Colour palettes.
+- Limbs.
+- Weapons.
+- Distinctive features.
+- Potential movement styles.
+Use the references to develop original game creatures.
+Some reference pages contain artist signatures, logos or credits. Do not assume the displayed artwork or models are
+free for reuse.
+6.5 Visual reference inventory
+Create:
+VISUAL_REFERENCE_INVENTORY.md
+For every reference image, record:
+- PDF filename.
+- Page number.
+- Subject.
+- Important features.
+- Silhouette.
+- Colour palette.
+- Materials.
+- Lighting.
+- Atmosphere.
+- Intended game use.
+- Whether an actual usable asset file exists.
+- Whether further modelling is required.
+- Any licensing concern.
+Do not silently treat a reference picture as an importable model.
+6.6 Original visual identity
+WILDERMERE must have its own identity.
+Do not directly reproduce protected characters, game worlds or commercial assets from existing games.
+Build original models and visual designs inspired by the general qualities of my references.
+Use assets only when their licences and intended usage are appropriate.
+Maintain an asset licence inventory.
+---
+PART 7 — GAME VISION
+WILDERMERE is a fantasy action-adventure and magical exploration sandbox.
+The central experience should combine:
+- Peaceful exploration.
+- Beautiful environments.
+- Mystery.
+- Medieval architecture.
+- Ancient ruins.
+- Magical landscapes.
+- Environmental puzzles.
+- Spell-based combat.
+- Fantasy creatures.
+- Collectibles.
+- Secrets.
+
+- Discoverable locations.
+- Character progression.
+- An expandable fantasy world.
+The player should want to explore the world even when there are no enemies nearby.
+The game should offer:
+- Beautiful natural environments.
+- Medieval villages.
+- Forest paths.
+- Bridges.
+- Rivers.
+- Waterfalls.
+- Mountain viewpoints.
+- Floating islands.
+- Ancient magical structures.
+- Hidden caves.
+- Secret passages.
+- Collectibles.
+- Interactive objects.
+- Magical environmental interactions.
+- Creature encounters.
+- A mysterious underlying story.
+Exploration must feel meaningful.
+Avoid filling the world with meaningless objects simply to make it appear large.
+7.1 Visual quality
+Visual quality is a major priority.
+Pay attention to:
+- Environmental composition.
+- Scale.
+- Terrain quality.
+- Geometry.
+- Materials.
+- Lighting.
+- Shadows.
+- Water.
+- Vegetation.
+- Architecture.
+- Atmospheric perspective.
+- Distant scenery.
+- Colour harmony.
+- Particle effects.
+- Character presentation.
+- Animation quality.
+Avoid:
+- Flat terrain.
+- Empty landscapes.
+- Generic buildings.
+- Repetitive vegetation.
+- Unconvincing water.
+- Poor lighting.
+- Cheap-looking interfaces.
+- Random decorative clutter.
+- Excessive visual effects.
+- Primitive shapes presented as finished assets.
+Create a cohesive visual language.
+Aim for the strongest artistic quality realistically achievable on mobile devices.
+Do not assume that more polygons or more particles automatically mean better visual quality.
+---
+PART 8 — THE SIX MAJOR WORLD REGIONS
+The game must have six distinct major regions.
+
+They must belong to one shared fantasy universe.
+If the original HTML prototype already contains locations that correspond to these descriptions, reconstruct and
+improve those locations rather than creating unnecessary duplicate regions.
+REGION 1 — THE FLOATING KINGDOM
+Environment requirements:
+- Large floating grassy islands.
+- Medieval tower with a green roof.
+- Wooden suspension bridges.
+- Snow-covered mountains.
+- High waterfalls.
+- Clouds below the islands.
+- Distant scenery.
+- Magical particles.
+- Ancient architecture.
+- Hidden locations.
+Visual identity:
+The region must feel like a kingdom suspended above the clouds.
+Create strong differences in altitude and scale.
+The player should be able to explore multiple floating islands, cross bridges, discover hidden areas and interact with
+ancient magical objects.
+REGION 2 — THE GREEN VALLEY
+Environment requirements:
+- Peaceful medieval village.
+- Large tower.
+- Medieval houses.
+- Cottages.
+- River.
+- Wooden bridges.
+- Green hills.
+- Large trees.
+- Gardens.
+- Countryside scenery.
+- Natural walking paths.
+Visual identity:
+The region should feel peaceful, welcoming and inhabited.
+Buildings should form a believable settlement rather than isolated decorative models.
+Create paths, village spaces and visual connections between important structures.
+REGION 3 — THE ENCHANTED FOREST
+Environment requirements:
+- Dense forests.
+- Rocky canyons.
+- Rivers.
+- Large old trees.
+- Flowers.
+- Vegetation.
+- Natural caves.
+- Hidden passages.
+- Ancient magical objects.
+- Morning and evening lighting.
+- Harmless wildlife.
+Visual identity:
+The forest should have environmental depth, recognisable landmarks and changing scenery.
+Create magical exploration opportunities and environmental puzzles.
+REGION 4 — THE FLOATING ROCKS
+Environment requirements:
+- Floating rock formations.
+
+- Ancient stone structures.
+- Magical waterways.
+- Unusual terrain.
+- Ancient ruins.
+- Floating debris.
+- Mystical particles.
+- Hidden locations.
+- Unusual environmental geometry.
+Visual identity:
+This region should feel ancient and mysterious.
+Its geometry should appear intentional rather than randomly scattered.
+Use composition, scale and atmosphere to create its identity.
+REGION 5 — THE TWILIGHT CLIFFS
+Environment requirements:
+- Medieval cottage on a cliff.
+- Distant mountains.
+- Wide valley.
+- Sunset.
+- Warm glowing windows.
+- Evening ambience.
+- Rock formations.
+- Beautiful viewing locations.
+Visual identity:
+This should be a peaceful, cinematic region.
+Prioritise beautiful viewpoints, warm lighting, distant landscapes and atmospheric depth.
+REGION 6 — THE FLOWER VILLAGE
+Environment requirements:
+- Colourful medieval buildings.
+- Distinctive red-roofed main house.
+- Flower fields.
+- Winding dirt paths.
+- Wooden fences.
+- Wooden bridges.
+- Small water body.
+- Gardens.
+- Decorative vegetation.
+Visual identity:
+This should be an attractive, colourful and welcoming settlement.
+Create an environment that feels carefully designed rather than randomly populated.
+8.1 Connect the six regions
+The regions must feel like part of one connected world.
+Possible connections:
+- Natural pathways.
+- Mountain passes.
+- Wooden bridges.
+- Hidden passages.
+- Ancient magical gates.
+- Portals.
+- Special transportation points.
+Use seamless transitions wherever technically practical.
+Do not create six isolated demo levels and call them a connected open world.
+Use efficient scene loading and streaming where appropriate for mobile performance.
+---
+PART 9 — MAIN PLAYABLE CHARACTER
+Develop a complete playable 3D character based on the supplied reference.
+
+Requirements:
+- Recognisable appearance.
+- Proper 3D model.
+- Suitable topology.
+- UVs.
+- Textures.
+- Materials.
+- Rig.
+- Skeletal hierarchy.
+- Animation compatibility.
+- Correct scale.
+- Appropriate proportions.
+- Mobile optimisation.
+9.1 Required animations
+Implement:
+1. Idle.
+2. Walking.
+3. Running.
+4. Sprinting.
+5. Jumping.
+6. Landing.
+7. Turning.
+8. Dodging.
+9. Casting.
+10. Combat movement.
+11. Weapon or staff handling.
+12. Spell-specific casting.
+13. Hit reactions.
+14. Recovery.
+Use animation blending and appropriate state management.
+The character must not simply slide over the terrain.
+Movement animations must correspond to movement speed and direction.
+9.2 Camera system
+Evaluate first-person and third-person perspectives.
+My initial preference is a magical staff experience, but third-person deserves serious consideration.
+Compare:
+- Character presentation.
+- Exploration.
+- Combat visibility.
+- Spell animation visibility.
+- Mobile camera control.
+- Environmental awareness.
+The recommended default is third-person if that provides the strongest overall presentation.
+However, keep the camera architecture modular so first-person can be implemented later.
+9.3 Touchscreen controls
+Design controls specifically for Android landscape mode.
+Include:
+- Virtual movement joystick.
+- Camera-look area.
+- Jump button.
+- Sprint control.
+- Dodge button.
+- Primary magic button.
+- Spell selection button.
+- Interaction button.
+- Spellbook access.
+Controls must be:
+- Responsive.
+
+- Comfortable.
+- Properly sized.
+- Customisable where practical.
+- Compatible with different screen sizes.
+Do not place controls over important visual content unnecessarily.
+Provide settings for sensitivity and control layout where practical.
+---
+PART 10 — MONSTERS AND CREATURE SYSTEM
+Build an expandable creature framework.
+The requested enemy archetypes are:
+1. Large heavy brutes.
+2. Armoured warriors.
+3. Agile attackers.
+4. Berserkers.
+5. Ranged attackers.
+6. Magical enemies.
+7. Flying creatures.
+8. Boss creatures.
+Do not make one generic creature with different colour materials.
+Every major archetype should have its own:
+- Shape.
+- Silhouette.
+- Appearance.
+- Movement style.
+- Attack patterns.
+- Defensive behaviour.
+- Animation set.
+- Sound.
+- Gameplay purpose.
+10.1 Creature architecture
+Develop an expandable creature registry or equivalent system.
+Each creature should have appropriate:
+- Identity.
+- Model.
+- Materials.
+- Rig.
+- Animations.
+- Movement.
+- Health.
+- Detection.
+- Aggression.
+- Attack logic.
+- Defence logic.
+- Hit reactions.
+- Knockback.
+- Stagger.
+- Defeat behaviour.
+- Respawn logic.
+- Audio.
+10.2 Creature AI
+Implement appropriate states:
+- Idle.
+- Patrol.
+- Detection.
+- Investigation.
+- Pursuit.
+- Attack preparation.
+- Attacking.
+- Defending.
